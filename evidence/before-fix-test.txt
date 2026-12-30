@@ -1,0 +1,27 @@
+# Kết quả chạy npm test TRƯỚC KHI SỬA (ex07/app)
+
+Command: npm test (node --test)
+Result: 27/27 pass (nhưng không có test nào cho bộ lọc trạng thái và không phát hiện route DELETE làm thừa).
+
+▶ Booking API
+  ✔ creates a single booking and reflects it in bookings and room availability (22.3296ms)
+  ✔ rejects invalid booking payloads with 400 (16.7677ms)
+  ✔ rejects overlapping bookings in the same room but allows adjacent slots and other rooms (21.2645ms)
+  ✔ handles weekly recurring bookings, validation, and partial conflicts (14.3886ms)
+  ✔ cancels a booking by status and frees the slot for re-booking (14.7712ms)
+  ✔ cancels following occurrences in a weekly series (11.6367ms)
+  ✔ returns 404 when cancelling a non-existent booking (1.7092ms)
+  ✔ (1) allows cancelling a booking that starts in the future (11.8901ms)
+  ✔ (2) rejects cancelling a booking that has already started or passed with 409 and Vietnamese message, keeping status booked (14.7424ms)
+  ✔ (3) cancelling following occurrences only cancels unstarted occurrences (11.2216ms)
+  ✔ returns 404 when rescheduling a non-existent booking (1.5609ms)
+  ✔ rejects invalid time ranges when rescheduling with 400 (13.3767ms)
+  ✔ rejects rescheduling a cancelled booking with 409 and keeps original times (12.3038ms)
+  ✔ rejects rescheduling a past or ongoing booking with 409 and keeps original times (15.6386ms)
+✔ Booking API (387.117ms)
+▶ date helpers (7 pass)
+▶ Booking API safety (6 pass)
+ℹ tests 27
+ℹ suites 3
+ℹ pass 27
+ℹ fail 0
